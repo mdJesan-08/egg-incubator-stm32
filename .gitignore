@@ -1,0 +1,19 @@
+# STM32CubeIDE build output and local workspace settings
+Debug/
+Release/
+.settings/
+*.launch
+# Local backups and generated binaries
+*.bak
+*.o
+*.d
+*.elf
+*.bin
+*.hex
+*.map
+*.list
+*.su
+*.cyclo
+.env
+.env.*
+.DS_Store
